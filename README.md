@@ -1,19 +1,38 @@
 ![Header](./ac_header.png)
 
-### Hi, I'm Eiver 👋
+# Hi, I'm Eiver 👋
 
-**I build apps, games and websites.**
+**I build apps, games and websites. In public.**
 
-I like to make things that work and look good, from small tools to full projects.
+This profile is my log. Everything I learn ends up here: a new app, a game test, or a fix on a fansite. Follow along or fork what you like.
 
-**What I do**
+## What I build
 
-- 🧩 **Apps** — tools and utilities, desktop and web
-- 🎮 **Games** — Unity (C#) and Unreal (C++), plus Roblox and VRChat worlds
-- 🌐 **Websites** — HTML, CSS, JavaScript, PHP and Node bots
+**🧩 Apps**
+Tools and utilities. Small things that solve a real problem.
 
-**Right now**
+**🎮 Games**
+Unity with C# for gameplay, systems and editor tools.
+Unreal Engine with C++ for engine-level work and bigger projects.
+Also Roblox and VRChat worlds.
 
-Working on a trading bot, a VR music venue and a VRChat avatar.
+**🌐 Websites**
+Habbo fansites and community sites. HTML, CSS, JavaScript, PHP and Node.
 
-Feel free to look around. Fork, test, or say hi.
+## Open source
+
+- **[Habble](https://github.com/audictcode/Habble)** — Spanish Habbo fansite. JavaScript. Live at [habble.org](http://www.habble.org)
+
+More projects go public as they get stable.
+
+## Right now
+
+- A trading bot with a web panel and a Node worker
+- A VR music venue for VRChat
+- A VRChat avatar project
+
+## Watch the progress
+
+I push often and I keep the repos readable. Star a repo if it helps you.
+
+Thanks for stopping by.
